@@ -1,11 +1,43 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 13 participants playing Tetris at three difficulty levels (easy, optimal, hard). Oxy-, deoxy-, and total-hemoglobin concentrations were measured over the left prefrontal-parietal region with a NIRx NIRSport2 system. The dataset supports research on predicting flow-state intensity from EEG and fNIRS biomarkers. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, and the simultaneously recorded EEG and VAS data were not converted.",
+  "methods_description": "fNIRS was recorded with a NIRSport2 (NIRx) using a 3 x 5 probe configuration over the left prefrontal-parietal region at about 10.17 Hz, with 22 channels and wavelengths of 760/850 nm. Participants played Tetris at three difficulty levels. Hemoglobin tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Saki Watanabe": {},
     "Tatsuya Suzuki": {},
     "Yumie Ono": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Tetris"
+    },
+    {
+      "term": "flow state"
+    },
+    {
+      "term": "task difficulty"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.51068/data.abe.28571420.v1",
@@ -28,45 +60,18 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "102 MB (14 files)"
+    "206 MB (27 files)"
   ],
   "formats": [
     ".json",
     ".snirf",
     ".tsv"
   ],
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 13 participants playing Tetris at several difficulty levels (easy, optimal, hard). This copy converts the fNIRS hemoglobin signals (HbO, HbR, HbT; 22 channels) to BIDS-NIRS in SNIRF format, with trigger-based events. The data were collected to study flow state and its prediction from EEG and fNIRS biomarkers.",
-  "methods_description": "fNIRS was recorded with 22 channels at a time step of about 0.0983 s, with oxy-, deoxy- and total-hemoglobin signals and trigger event codes. EEG was recorded with 6 channels at 500 Hz, together with visual analog scale ratings, during Tetris sessions at three difficulty levels. Only the fNIRS tables were converted to SNIRF in this copy.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "flow state"
-    },
-    {
-      "term": "Tetris"
-    },
-    {
-      "term": "Video Games",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018910"
-    },
-    {
-      "term": "difficulty level"
-    }
-  ],
-  "source_hash": "b5a162eb4f02039e09a86043f6b76ad0a71310ac2ff42a0cf5235d2a43324c0f"
+  "source_hash": "e21bbef57fdbbeb07bb9c67fc783e97c97da8e22416c0cd6f976642b07e4d962"
 }
