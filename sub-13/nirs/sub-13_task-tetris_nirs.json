@@ -1,0 +1,10 @@
+{
+  "TaskName": "tetris",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 44,
+  "NIRSSourceOptodeCount": 22,
+  "NIRSDetectorOptodeCount": 22,
+  "RecordingDuration": 1436.22,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 22
+}
