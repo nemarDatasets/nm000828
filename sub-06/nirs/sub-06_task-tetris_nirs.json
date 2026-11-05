@@ -34,9 +34,9 @@
     "hb_unit": {
       "Value": "mM",
       "Confidence": "derived-from-data",
-      "Source": "a release file (.log) (script a release file (.py) vendor convention https://www.easymanua.ls/nirx/nirsport/manual?p=59 (NIRx NIRSport/NIRStar user manual, Trace Plot Display)",
-      "Quote": "If no scale factor (i.e., '1') is applied, the unit of the Hb states is mmol/l.",
-      "Note": "WEAK: release headers give no unit (EEG columns say [µV], fNIRS columns none); paper gives none. Within-channel std 0.0009-0.008 (sub1, sub7): as uM = 1-8 nM (implausible), as M impossible, as mM*mm = 0.03-0.27 uM (implausible); remaining mM (1-8 uM) vs mM*cm (0.3-2.7 uM) decided by the NIRx vendor convention (mmol/l). Large constant offsets (|mean| 0.1-0.6) are present. Coordinator may prefer to keep n/a."
+      "Source": "test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md)",
+      "Quote": "T2 HbO range5-95 0.003338 -> mM 3.3 uM (in range, 1.1x above upper), mM*cm 0.19 uM (1.6x below lower), mM*mm 0.019 uM, uM 0.003 uM, M 3300 uM; cardiac p-p 0.000828 (SNR 5.0) -> mM 0.83 uM (1.7x above), mM*cm 0.046 uM (1.1x below). T3 n/a (no optode positions). T4 HbO/HbR std ratio 1.667, corr -1.00000 (HbR = -0.6 x HbO exactly: the release derives both from one signal; sanity only). T5 no unit in release headers or paper; NIRx (NIRStar/nirsLAB) convention mmol/l.",
+      "Note": "Decision mM (medium): mM and mM*cm both land within a factor 2 of the ranges (test 2 alone does not separate them); mM is centred on the HbO range and matches the NIRx mmol/l convention of the recording software; uM, M, mM*mm are excluded by >10x. Candidates: M; mM; uM; mM*cm; mM*mm."
     },
     "channel_kinds": {
       "Value": "per channel: oxy-Hb, deoxy-Hb, total-Hb (total = oxy+deoxy within 1e-7)",

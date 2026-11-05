@@ -1,3 +1,6 @@
+1.0.2
+  - Acquisition facts filled from written sources or documented tests, with provenance (README Data provenance table, FactsProvenance in *_nirs.json, code/facts.json; device-spec, software-convention and data-derived values flagged): wavelengths 760/850 (device-spec); device NIRx NIRSport2 (paper); sampling frequency 10.17 (paper); hb unit mM (derived-from-data); channel kinds per channel: oxy-Hb, deoxy-Hb, total-Hb  (stated). Second correction: the Hb unit is now decided by the documented unit tests of R6 facts/units (derived-from-data, medium confidence), replacing the earlier magnitude-only inference. 
+  - The files now load in MNE-Python; Known issues sentences no longer true were removed. Signal values unchanged.
 1.0.1
   - Acquisition facts that the first conversion lacked are now filled from written sources, with provenance (README 'Data provenance' table, FactsProvenance in *_nirs.json, code/facts.json; device-specification, software-convention and data-derived values are flagged): wavelengths 760/850 (device-spec); device NIRx NIRSport2 (paper); sampling frequency 10.17 (paper); hb unit mM (derived-from-data); channel kinds per channel: oxy-Hb, deoxy-Hb, total-Hb  (stated).
   - The files now load in MNE-Python; Known issues sentences that are no longer true were removed. Signal values unchanged.
