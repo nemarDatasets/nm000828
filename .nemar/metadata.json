@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 13 participants playing Tetris at three difficulty levels (easy, optimal, hard). Oxy-, deoxy-, and total-hemoglobin concentrations were measured over the left prefrontal-parietal region with a NIRx NIRSport2 system. The dataset supports research on predicting flow-state intensity from EEG and fNIRS biomarkers. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, and the simultaneously recorded EEG and VAS data were not converted.",
-  "methods_description": "fNIRS was recorded with a NIRSport2 (NIRx) using a 3 x 5 probe configuration over the left prefrontal-parietal region at about 10.17 Hz, with 22 channels and wavelengths of 760/850 nm. Participants played Tetris at three difficulty levels. Hemoglobin tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 13 participants playing Tetris at three difficulty levels (easy, optimal, hard), collected to study the flow state. This copy provides the fNIRS portion, converted to BIDS-NIRS (SNIRF), with oxy-, deoxy- and total-hemoglobin signals from 22 channels over the left prefrontal-parietal region. The total recording duration is about 5.3 hours.",
+  "methods_description": "fNIRS was acquired with a NIRx NIRSport2 system (760/850 nm) over the left prefrontal-parietal region in a 3 × 5 probe configuration, at a sampling rate of about 10.17 Hz. Participants played Tetris at three difficulty levels. EEG (6 channels, 500 Hz) and VAS data were recorded in the same sessions but were not converted in this copy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,23 +19,21 @@
       "term": "EEG"
     },
     {
+      "term": "flow state"
+    },
+    {
       "term": "Tetris"
     },
     {
-      "term": "flow state"
+      "term": "Video Games",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018910"
     },
     {
       "term": "task difficulty"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -73,5 +71,5 @@
     ".snirf",
     ".tsv"
   ],
-  "source_hash": "e21bbef57fdbbeb07bb9c67fc783e97c97da8e22416c0cd6f976642b07e4d962"
+  "source_hash": "1eda77d79ce676dac8981308f1a215940eb7e19e4707a301f370128cb40d8c1e"
 }
