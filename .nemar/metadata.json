@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Saki Watanabe": {},
+    "Tatsuya Suzuki": {},
+    "Yumie Ono": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.51068/data.abe.28571420.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.14326/abe.13.335",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000828",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000828",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "102 MB (14 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 13 participants playing Tetris at several difficulty levels (easy, optimal, hard). This copy converts the fNIRS hemoglobin signals (HbO, HbR, HbT; 22 channels) to BIDS-NIRS in SNIRF format, with trigger-based events. The data were collected to study flow state and its prediction from EEG and fNIRS biomarkers.",
+  "methods_description": "fNIRS was recorded with 22 channels at a time step of about 0.0983 s, with oxy-, deoxy- and total-hemoglobin signals and trigger event codes. EEG was recorded with 6 channels at 500 Hz, together with visual analog scale ratings, during Tetris sessions at three difficulty levels. Only the fNIRS tables were converted to SNIRF in this copy.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "flow state"
+    },
+    {
+      "term": "Tetris"
+    },
+    {
+      "term": "Video Games",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018910"
+    },
+    {
+      "term": "difficulty level"
+    }
+  ],
+  "source_hash": "b5a162eb4f02039e09a86043f6b76ad0a71310ac2ff42a0cf5235d2a43324c0f"
+}
