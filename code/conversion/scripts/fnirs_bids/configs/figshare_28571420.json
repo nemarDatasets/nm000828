@@ -1,0 +1,51 @@
+{
+ "reader": "table",
+ "include_regex": "Table6 Time series data of fNIRS/Table6_\\d+ Time series data of fNIRS \\(sub\\d+\\)\\.csv$",
+ "table": {
+  "kind": "csv",
+  "sep": ",",
+  "skiprows": 0,
+  "header": true,
+  "time_col": "time [s]",
+  "time_scale": 1,
+  "columns": "^ch\\d+: (oxy|deoxy|total)-Hb$",
+  "kind_map": {
+   "HbO": "^ch\\d+: oxy-Hb$",
+   "HbR": "^ch\\d+: deoxy-Hb$",
+   "HbT": "^ch\\d+: total-Hb$"
+  },
+  "channel_regex": "^ch(\\d+):",
+  "marker_col": "trigger"
+ },
+ "subject_regex": "\\(sub(\\d+)\\)\\.csv$",
+ "subjects_expected": 13,
+ "subjects_evidence": "13 per-subject Table6 files (sub1..sub13) and 13 rows in Table1 Participant information.csv",
+ "task": "tetris",
+ "authors": [
+  "Saki Watanabe",
+  "Tatsuya Suzuki",
+  "Yumie Ono"
+ ],
+ "participants_csv": {
+  "path": "csvdata.zip!csvdata/Table1 Participant information.csv",
+  "id_col": "",
+  "id_regex": "sub(\\d+)",
+  "cols": {
+   "sex": "sex",
+   "age": "age"
+  }
+ },
+ "participants_note": [
+  "sex and age from Table1 Participant information.csv of the release"
+ ],
+ "events_note": "trial_type is the raw trigger code (1-12, once each per run); the release does not define the codes. The order of the three difficulty levels (easy/optimal/hard) per subject is in Table2 Trial order.csv and flow scores in Table3 Flow score.csv of the source; neither is mapped to events.",
+ "table_note": "Per-subject fNIRS csv (Table6): header 'time [s],trigger,ch<k>: oxy-Hb,ch<k>: deoxy-Hb,ch<k>: total-Hb' for 22 channels, time step 0.0983 s; trigger column holds event codes.",
+ "known_gaps": [
+  "Hb unit not stated in the header (EEG columns state uV, Hb columns state none); no README in the release",
+  "no source/detector pairs in the table (channel k = ch<k>); per-subject MNI channel coordinates (Table MNI coordinate csv) not converted",
+  "EEG (Table5, 6 channels, 500 Hz) and VAS (Table4) time series of the same sessions are other modalities and not converted; trial order/flow score tables not mapped to events"
+ ],
+ "known_issues": [
+  "The release does not state the unit of the HbO/HbR/HbT values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit)"
+ ]
+}

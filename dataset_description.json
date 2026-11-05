@@ -1,5 +1,5 @@
 {
-  "Name": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
+  "Name": "EEG and fNIRS during Tetris gameplay at varied difficulty levels (Watanabe et al. 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

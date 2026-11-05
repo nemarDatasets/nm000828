@@ -1,3 +1,11 @@
+1.0.3
+  - sourcedata/ added: the original release files exactly as downloaded (1 files, 212,326,797 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot 2d263f964f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Name changed to "EEG and fNIRS during Tetris gameplay at varied difficulty levels (Watanabe et al. 2024)" (was "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels").
+
 1.0.2
   - Acquisition facts filled from written sources or documented tests, with provenance (README Data provenance table, FactsProvenance in *_nirs.json, code/facts.json; device-spec, software-convention and data-derived values flagged): wavelengths 760/850 (device-spec); device NIRx NIRSport2 (paper); sampling frequency 10.17 (paper); hb unit mM (derived-from-data); channel kinds per channel: oxy-Hb, deoxy-Hb, total-Hb  (stated). Second correction: the Hb unit is now decided by the documented unit tests of R6 facts/units (derived-from-data, medium confidence), replacing the earlier magnitude-only inference. 
   - The files now load in MNE-Python; Known issues sentences no longer true were removed. Signal values unchanged.

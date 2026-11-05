@@ -1,0 +1,742 @@
+{
+  "id": "figshare_28571420",
+  "cid": "figshare:28571420",
+  "format": "table",
+  "formats_seen": {
+    "table": 13,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 13,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 14606,
+      "n_times_out": 14606,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14606,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1424.228352,
+      "events_min_onset_s": 57.50783992,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1435.83,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 14642,
+      "n_times_out": 14642,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041666787,
+      "fs_out": 10.172526041666787,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14642,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1430.126592,
+      "events_min_onset_s": 67.33823991,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1439.37,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 14645,
+      "n_times_out": 14645,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14645,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1433.174016,
+      "events_min_onset_s": 79.13472009,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1439.66,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 14421,
+      "n_times_out": 14421,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14421,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1410.6624,
+      "events_min_onset_s": 56.328192,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1417.64,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 14610,
+      "n_times_out": 14610,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14610,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1428.455424,
+      "events_min_onset_s": 71.56531191,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1436.22,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 14936,
+      "n_times_out": 14936,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14936,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1458.733056,
+      "events_min_onset_s": 84.14822412,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1468.27,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 14547,
+      "n_times_out": 14547,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041666787,
+      "fs_out": 10.172526041666787,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14547,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1420.886016,
+      "events_min_onset_s": 63.11116815,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1430.03,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 15430,
+      "n_times_out": 15430,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15430,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1508.179968,
+      "events_min_onset_s": 150.3068161,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1516.83,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 14645,
+      "n_times_out": 14645,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14645,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1432.584192,
+      "events_min_onset_s": 76.28390384,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1439.66,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 15099,
+      "n_times_out": 15099,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15099,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1476.624384,
+      "events_min_onset_s": 121.6020482,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1484.29,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 15987,
+      "n_times_out": 15987,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041665316,
+      "fs_out": 10.172526041665316,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15987,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1564.114944,
+      "events_min_onset_s": 201.9164162,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1571.59,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 15062,
+      "n_times_out": 15062,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15062,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1472.888832,
+      "events_min_onset_s": 115.5072,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1480.65,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-tetris_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 15328,
+      "n_times_out": 15328,
+      "n_ch_src": 66,
+      "n_ch_out": 66,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 12,
+      "events_out": 12,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15328,
+      "mne_n_ch": 44,
+      "notes": [
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2)",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/figshare_28571420.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 12,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 12,
+      "events_tsv": 12,
+      "events_max_onset_s": 1500.708864,
+      "events_min_onset_s": 139.59168,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 1506.8,
+      "pos_dim": 0,
+      "n_channels": 66,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22,
+        "MISC": 22
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 13
+  },
+  "subjects": 13,
+  "subjects_census": "unknown",
+  "subjects_expected": 13,
+  "events_beyond_recording_ok": [],
+  "hours": 5.296,
+  "n_ok": 13,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "participants_csv_rows": true,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 18.8,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760,
+        850
+      ],
+      "confidence": "device-spec"
+    },
+    "device": {
+      "value": "NIRx NIRSport2",
+      "confidence": "paper"
+    },
+    "sampling_frequency": {
+      "value": 10.17,
+      "confidence": "paper"
+    },
+    "hb_unit": {
+      "value": "mM",
+      "confidence": "derived-from-data"
+    },
+    "channel_kinds": {
+      "value": "per channel: oxy-Hb, deoxy-Hb, total-Hb (total = oxy+deoxy within 1e-7)",
+      "confidence": "stated"
+    }
+  }
+}

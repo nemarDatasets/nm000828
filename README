@@ -1,4 +1,4 @@
-# EEG and functional NIRS data during Tetris gameplay across varied difficulty levels
+# EEG and fNIRS during Tetris gameplay at varied difficulty levels (Watanabe et al. 2024)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -65,3 +65,11 @@ Acquisition facts that the recording files do not state, with where each value c
 - in the header (EEG columns state uV, Hb columns state none); no README in the release.
 - no source/detector pairs in the table (channel k = ch<k>); per-subject MNI channel coordinates (Table MNI coordinate csv) not converted.
 - EEG (Table5, 6 channels, 500 Hz) and VAS (Table4) time series of the same sessions are other modalities and not converted; trial order/flow score tables not mapped to events.
+
+## Source data, code and quality checks (version 1.0.3)
+
+- sourcedata/figshare_28571420/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- sourcedata/paper/10.14326_abe.13.335.pdf: open-access PDF of the paper (CC-BY).
