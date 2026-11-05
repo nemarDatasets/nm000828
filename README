@@ -17,7 +17,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - fNIRS recording files found by the census, by format: {'table': 13}. Only the table files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'csv': 42}. They stay available from the source repository.
 - Tasks (BIDS task labels): tetris.
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 286, 'NIRSCWHBR': 286, 'MISC': 286}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 286, 'NIRSCWHBR': 286, 'MISC': 286}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
 
 ## Participants
 
@@ -30,14 +30,25 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - Per-subject fNIRS csv (Table6): header 'time [s],trigger,ch<k>: oxy-Hb,ch<k>: deoxy-Hb,ch<k>: total-Hb' for 22 channels, time step 0.0983 s; trigger column holds event codes.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 0 of 13 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- 13 of 13 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
-- Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers.
+- Notes from the readers: HbT channels are stored in a second SNIRF data block (/nirs/data2, same time vector); /nirs/data1 holds the other channels, because mne.io.read_raw_snirf reads only data1 and refuses HbT (dataset config hbt_separate_block: MNE read_raw_snirf reads data1 only and refuses HbT (fhbt); HbT kept losslessly in /nirs/data2); hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (a release file (.log) (script a release file (.py) vendor convention https://www.easymanua.ls/nirx/nirsport/manual?p=59 (NIRx NIRSport/NIRStar user manual, Trac)); values unchanged; probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11)); signal table without a probe layout: source/detector indices are the table channel numbers.
 
-## Known issues
+## Data provenance
 
-- 13 of 13 converted files do not open with mne.io.read_raw_snirf (MNE-Python): the SNIRF files carry no probe wavelengths and mne.io.read_raw_snirf needs at least two (the BIDS validator accepts them).
-- The release does not state the unit of the HbO/HbR/HbT values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit).
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 760, 850 | https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11) | Illumination type LED / LED / LASER ... Source wavelengths (nm) 760/850 / 760/850 / 785/830 (columns: Single device / Multi-device mode / With Borealis) | device-spec |
+| Device | NIRx NIRSport2 | Adv Biomed Eng 13:335 doi:10.14326/abe.13.335 (J-STAGE PDF, Methods) | The optical probes of the fNIRS system (NIRSport2, NIRx Medical Technologies LLC, NY , USA) were placed over the left prefrontal-parietal region in a 3 × 5 configuration | paper |
+| Sampling frequency (Hz) | 10.17 | doi:10.14326/abe.13.335 | Oxygenated hemoglobin (oxy-Hb) and deoxygenated hemoglobin (deoxy-Hb) concentrations were measured at a sampling rate of 10.17 Hz. | paper |
+| Hemoglobin unit | mM | a release file (.log) (script a release file (.py) vendor convention https://www.easymanua.ls/nirx/nirsport/manual?p=59 (NIRx NIRSport/NIRStar user manual, T... | If no scale factor (i.e., '1') is applied, the unit of the Hb states is mmol/l. | derived-from-data |
+| Channel kinds | per channel: oxy-Hb, deoxy-Hb, total-Hb (total = oxy+deoxy within 1e-7) | csvdata.zip!csvdata/Table6 .../Table6_1 ... (sub1).csv header | time [s],trigger,ch1: oxy-Hb,ch1: deoxy-Hb,ch1: total-Hb,ch2: oxy-Hb,... | stated |
+
+- Flag: Wavelengths (nm), Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Wavelengths (nm): Paper names NIRSport2 only. The laser 785/830 option exists only "With Borealis" (MRI fibre system). This study is a lab EEG+fNIRS Tetris experiment (no MRI), so the LED single-device 760/850 applies.
+- Sampling frequency (Hz): time column step 0.098304 s = 10.1725 Hz (derived, sub1/sub7)
 
 ## Optode positions
 
@@ -51,7 +62,6 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 ## Known gaps
 
-- Hb unit not stated in the header (EEG columns state uV, Hb columns state none); no README in the release.
+- in the header (EEG columns state uV, Hb columns state none); no README in the release.
 - no source/detector pairs in the table (channel k = ch<k>); per-subject MNI channel coordinates (Table MNI coordinate csv) not converted.
 - EEG (Table5, 6 channels, 500 Hz) and VAS (Table4) time series of the same sessions are other modalities and not converted; trial order/flow score tables not mapped to events.
-

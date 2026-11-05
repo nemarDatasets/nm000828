@@ -6,5 +6,43 @@
   "NIRSDetectorOptodeCount": 22,
   "RecordingDuration": 1571.59,
   "RecordingType": "continuous",
-  "MiscChannelCount": 22
+  "MiscChannelCount": 22,
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        760,
+        850
+      ],
+      "Confidence": "device-spec",
+      "Source": "https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11)",
+      "Quote": "Illumination type LED | LED | LASER ... Source wavelengths (nm) 760/850 | 760/850 | 785/830 (columns: Single device | Multi-device mode | With Borealis)",
+      "Note": "Paper names NIRSport2 only. The laser 785/830 option exists only \"With Borealis\" (MRI fibre system). This study is a lab EEG+fNIRS Tetris experiment (no MRI), so the LED single-device 760/850 applies."
+    },
+    "device": {
+      "Value": "NIRx NIRSport2",
+      "Confidence": "paper",
+      "Source": "Adv Biomed Eng 13:335 doi:10.14326/abe.13.335 (J-STAGE PDF, Methods)",
+      "Quote": "The optical probes of the fNIRS system (NIRSport2, NIRx Medical Technologies LLC, NY , USA) were placed over the left prefrontal-parietal region in a 3 × 5 configuration"
+    },
+    "sampling_frequency": {
+      "Value": 10.17,
+      "Confidence": "paper",
+      "Source": "doi:10.14326/abe.13.335",
+      "Quote": "Oxygenated hemoglobin (oxy-Hb) and deoxygenated hemoglobin (deoxy-Hb) concentrations were measured at a sampling rate of 10.17 Hz.",
+      "Note": "time column step 0.098304 s = 10.1725 Hz (derived, sub1/sub7)"
+    },
+    "hb_unit": {
+      "Value": "mM",
+      "Confidence": "derived-from-data",
+      "Source": "a release file (.log) (script a release file (.py) vendor convention https://www.easymanua.ls/nirx/nirsport/manual?p=59 (NIRx NIRSport/NIRStar user manual, Trace Plot Display)",
+      "Quote": "If no scale factor (i.e., '1') is applied, the unit of the Hb states is mmol/l.",
+      "Note": "WEAK: release headers give no unit (EEG columns say [µV], fNIRS columns none); paper gives none. Within-channel std 0.0009-0.008 (sub1, sub7): as uM = 1-8 nM (implausible), as M impossible, as mM*mm = 0.03-0.27 uM (implausible); remaining mM (1-8 uM) vs mM*cm (0.3-2.7 uM) decided by the NIRx vendor convention (mmol/l). Large constant offsets (|mean| 0.1-0.6) are present. Coordinator may prefer to keep n/a."
+    },
+    "channel_kinds": {
+      "Value": "per channel: oxy-Hb, deoxy-Hb, total-Hb (total = oxy+deoxy within 1e-7)",
+      "Confidence": "stated",
+      "Source": "csvdata.zip!csvdata/Table6 .../Table6_1 ... (sub1).csv header",
+      "Quote": "time [s],trigger,ch1: oxy-Hb,ch1: deoxy-Hb,ch1: total-Hb,ch2: oxy-Hb,..."
+    }
+  }
 }
