@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 13 participants playing Tetris at three difficulty levels (easy, optimal, hard), collected to study the flow state. This copy provides the fNIRS portion, converted to BIDS-NIRS (SNIRF), with oxy-, deoxy- and total-hemoglobin signals from 22 channels over the left prefrontal-parietal region. The total recording duration is about 5.3 hours.",
-  "methods_description": "fNIRS was acquired with a NIRx NIRSport2 system (760/850 nm) over the left prefrontal-parietal region in a 3 × 5 probe configuration, at a sampling rate of about 10.17 Hz. Participants played Tetris at three difficulty levels. EEG (6 channels, 500 Hz) and VAS data were recorded in the same sessions but were not converted in this copy.",
+  "title": "EEG and fNIRS during Tetris gameplay at varied difficulty levels (Watanabe et al. 2024)",
+  "description": "This dataset contains fNIRS recordings from 13 participants playing Tetris at three difficulty levels (easy, optimal, hard), collected to study flow state. Hemoglobin concentration signals (oxy-, deoxy- and total-Hb) over the left prefrontal-parietal region were recorded with a NIRSport2 system at about 10.17 Hz. EEG and VAS data exist in the source release. This copy is a BIDS-NIRS (SNIRF) conversion of the table-format fNIRS files.",
+  "methods_description": "fNIRS was acquired with a NIRx NIRSport2 system using a 3 × 5 probe configuration over the left prefrontal-parietal region (22 channels, wavelengths 760/850 nm, ~10.17 Hz). Participants played Tetris at easy, optimal and hard difficulty levels, with trigger codes marking events. Hemoglobin tables were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D018910"
     },
     {
-      "term": "task difficulty"
+      "term": "hemoglobin"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     }
   ],
   "related_identifiers": [
@@ -64,12 +66,19 @@
     "nirs"
   ],
   "sizes": [
-    "206 MB (27 files)"
+    "410 MB (29 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "source_hash": "1eda77d79ce676dac8981308f1a215940eb7e19e4707a301f370128cb40d8c1e"
+  "source_hash": "f2aa26d9802e07fe9329700932d225f9e0d5a1cdc9247aeb482fde13faa35a4f"
 }
