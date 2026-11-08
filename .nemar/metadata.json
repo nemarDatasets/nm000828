@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and fNIRS during Tetris gameplay at varied difficulty levels (Watanabe et al. 2024)",
-  "description": "This dataset contains fNIRS recordings from 13 participants playing Tetris at three difficulty levels (easy, optimal, hard), collected to study flow state. Hemoglobin concentration signals (oxy-, deoxy- and total-Hb) over the left prefrontal-parietal region were recorded with a NIRSport2 system at about 10.17 Hz. EEG and VAS data exist in the source release. This copy is a BIDS-NIRS (SNIRF) conversion of the table-format fNIRS files.",
-  "methods_description": "fNIRS was acquired with a NIRx NIRSport2 system using a 3 × 5 probe configuration over the left prefrontal-parietal region (22 channels, wavelengths 760/850 nm, ~10.17 Hz). Participants played Tetris at easy, optimal and hard difficulty levels, with trigger codes marking events. Hemoglobin tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains simultaneous fNIRS and EEG recordings from 13 participants playing Tetris at three difficulty levels (easy, optimal, hard), collected to study the flow state. The fNIRS data were recorded over the left prefrontal-parietal region with a NIRSport2 system and converted to BIDS-NIRS (SNIRF) as oxy-, deoxy- and total-hemoglobin channels. The data support research on predicting flow-state intensity from EEG and fNIRS biomarkers.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (3 × 5 probe configuration over the left prefrontal-parietal region, 22 channels, about 10.17 Hz sampling rate, wavelengths 760/850 nm). EEG (6 channels, 500 Hz) and VAS ratings were collected in the same sessions. Participants played Tetris at easy, optimal and hard difficulty levels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,17 +25,13 @@
       "term": "Tetris"
     },
     {
-      "term": "Video Games",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018910"
+      "term": "prefrontal cortex"
     },
     {
       "term": "hemoglobin"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "video games"
     }
   ],
   "related_identifiers": [
@@ -80,5 +76,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "f2aa26d9802e07fe9329700932d225f9e0d5a1cdc9247aeb482fde13faa35a4f"
+  "source_hash": "4a3000236b19719066122686d0ac69945494ef7f26e0231357dbbd8563c544c6"
 }
