@@ -35,6 +35,78 @@
       "confidence": "stated",
       "source": "csvdata.zip!csvdata/Table6 .../Table6_1 ... (sub1).csv header",
       "quote": "time [s],trigger,ch1: oxy-Hb,ch1: deoxy-Hb,ch1: total-Hb,ch2: oxy-Hb,..."
+    },
+    "device.make": {
+      "value": "NIRx",
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, page 2, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "The optical probes of the fNIRS system (NIRSport2, NIRx Medical Technologies LLC, NY , USA)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.model": {
+      "value": "NIRSport2",
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, page 2, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "The optical probes of the fNIRS system (NIRSport2, NIRx Medical Technologies LLC, NY , USA)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.sampling_rate_hz": {
+      "value": 10.17,
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, page 2, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "Oxygenated hemoglobin (oxy-Hb) and deoxygenated hemoglobin (deoxy-Hb) concentrations were measured at a sampling rate of 10.17 Hz.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.n_channels": {
+      "value": 22,
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, record > description (figshare), paragraph 12 (paper/report match 2026-11-08)",
+      "quote": "This table presents the trigger data and fNIRS oxy-Hb, deoxy-Hb, and total-Hb signals from channels 1 to 22.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.holder": {
+      "value": "3 x 5 probe configuration",
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, page 2, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "were placed over the left prefrontal-parietal region in a 3 × 5 configuration",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "left prefrontal-parietal region"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, page 2, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "were placed over the left prefrontal-parietal region in a 3 × 5 configuration",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 13,
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, page 2, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "Thirteen healthy young adults with a mean age of 22.5 (standard deviation: ± 2.5) participated in the experi ment.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_mean": {
+      "value": 22.5,
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, page 2, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "Thirteen healthy young adults with a mean age of 22.5 (standard deviation: ± 2.5)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_sd": {
+      "value": 2.5,
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, page 2, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "Thirteen healthy young adults with a mean age of 22.5 (standard deviation: ± 2.5)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "paper",
+      "source": "paper doi:10.14326/abe.13.335, page 2, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "Thirteen healthy young adults with a mean age of 22.5",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {

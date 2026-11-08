@@ -44,5 +44,7 @@
       "Source": "csvdata.zip!csvdata/Table6 .../Table6_1 ... (sub1).csv header",
       "Quote": "time [s],trigger,ch1: oxy-Hb,ch1: deoxy-Hb,ch1: total-Hb,ch2: oxy-Hb,..."
     }
-  }
+  },
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSport2"
 }
