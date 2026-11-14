@@ -1,5 +1,5 @@
 {
-  "Name": "EEG and fNIRS during Tetris gameplay at varied difficulty levels (Watanabe et al. 2024)",
+  "Name": "fNIRS and EEG of flow during Tetris at varied difficulty in healthy young adults (Watanabe et al. 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -16,7 +16,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "2d263f964f",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000828/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
