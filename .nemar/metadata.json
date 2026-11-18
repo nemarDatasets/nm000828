@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG of flow during Tetris at varied difficulty in healthy young adults (Watanabe et al. 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 13 healthy young adults playing Tetris at varied difficulty levels (easy, optimal, hard) to study the flow state. fNIRS data were acquired with a NIRSport2 system over the left prefrontal-parietal region and converted to BIDS-NIRS (SNIRF). The accompanying study investigated predicting flow intensity using EEG and fNIRS biomarkers.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (760/850 nm) using a 3 × 5 probe configuration over the left prefrontal-parietal region at about 10.17 Hz. Oxy-, deoxy- and total hemoglobin concentrations were exported per channel (22 channels), with trigger codes marking events during Tetris play at three difficulty levels.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 13 healthy young adults playing Tetris at varied difficulty levels (easy, optimal, hard) to induce different intensities of the flow state. The fNIRS data were acquired with a NIRSport2 system over the left prefrontal-parietal region and converted to BIDS-NIRS (SNIRF). The study investigates EEG and fNIRS biomarkers for predicting flow intensity.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system (760/850 nm) with probes in a 3 x 5 configuration over the left prefrontal-parietal region, sampled at about 10.17 Hz. Oxy-, deoxy- and total hemoglobin concentrations were exported for 22 channels, with trigger codes marking events during Tetris play.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,10 +28,10 @@
       "term": "task difficulty"
     },
     {
-      "term": "hemoglobin"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "e5227caf3c353922254b8f2339cda57eaf93e56759ea1dd2dfdd8d730317a0b1"
+  "source_hash": "8f0fcd3c0fad4b5760a6ad063a3c6bdc0e3f67be87cfe9e0d6cb4536c9639edb"
 }
