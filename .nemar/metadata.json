@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG of flow during Tetris at varied difficulty in healthy young adults (Watanabe et al. 2024)",
-  "description": "fNIRS recordings acquired from 13 healthy young adults while they played Tetris at varied difficulty levels (easy, optimal, hard) to induce different degrees of flow. The release provides oxy-, deoxy- and total-hemoglobin concentration time series over 22 channels of the left prefrontal-parietal region, converted to BIDS-NIRS (SNIRF). Simultaneous EEG and visual analogue scale data were collected in the original release but are not converted here.",
-  "methods_description": "Hemoglobin concentrations were measured with a NIRx NIRSport2 system using a 3 × 5 probe configuration over the left prefrontal-parietal region at about 10.17 Hz. Participants performed Tetris at three difficulty levels, and event trigger codes were recorded alongside the signals.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 13 healthy young adults playing Tetris at varied difficulty levels (easy, optimal, hard) to study the flow state. fNIRS data were acquired with a NIRSport2 system over the left prefrontal-parietal region and converted to BIDS-NIRS (SNIRF). The accompanying study investigated predicting flow intensity using EEG and fNIRS biomarkers.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (760/850 nm) using a 3 × 5 probe configuration over the left prefrontal-parietal region at about 10.17 Hz. Oxy-, deoxy- and total hemoglobin concentrations were exported per channel (22 channels), with trigger codes marking events during Tetris play at three difficulty levels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,13 +25,13 @@
       "term": "Tetris"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "task difficulty"
     },
     {
       "term": "hemoglobin"
     },
     {
-      "term": "task difficulty"
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "4dca9c3a44e1cdf4fc6e76ee035193062d3adbf8e0625b9b9c147e5e33d3922b"
+  "source_hash": "e5227caf3c353922254b8f2339cda57eaf93e56759ea1dd2dfdd8d730317a0b1"
 }
