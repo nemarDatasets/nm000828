@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG of flow during Tetris at varied difficulty in healthy young adults (Watanabe et al. 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 13 healthy young adults playing Tetris at varied difficulty levels (easy, optimal, hard) to induce different intensities of the flow state. The fNIRS data were acquired with a NIRSport2 system over the left prefrontal-parietal region and converted to BIDS-NIRS (SNIRF). The study investigates EEG and fNIRS biomarkers for predicting flow intensity.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system (760/850 nm) with probes in a 3 x 5 configuration over the left prefrontal-parietal region, sampled at about 10.17 Hz. Oxy-, deoxy- and total hemoglobin concentrations were exported for 22 channels, with trigger codes marking events during Tetris play.",
+  "description": "Simultaneous fNIRS and EEG recordings from 13 healthy young adults playing Tetris at three difficulty levels (easy, optimal, hard) to induce varying intensities of the flow state. This NEMAR copy converts the public figshare release to BIDS-NIRS (SNIRF), keeping oxy-, deoxy- and total-hemoglobin concentration changes from 22 channels over the left prefrontal-parietal region. The data support research on predicting flow-state intensity from EEG and fNIRS biomarkers.",
+  "methods_description": "fNIRS was acquired with a NIRx NIRSport2 system (LED sources at 760/850 nm) over the left prefrontal-parietal region in a 3 × 5 probe configuration, at a sampling rate of about 10.17 Hz. Hemoglobin concentrations were exported as tables and converted to SNIRF. The same sessions also include 6-channel EEG at 500 Hz and VAS ratings, which were not converted. Participants played Tetris at three difficulty levels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,13 +25,15 @@
       "term": "Tetris"
     },
     {
-      "term": "task difficulty"
-    },
-    {
       "term": "prefrontal cortex"
     },
     {
-      "term": "hemoglobin"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+    },
+    {
+      "term": "video game"
     }
   ],
   "related_identifiers": [
@@ -76,5 +78,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "8f0fcd3c0fad4b5760a6ad063a3c6bdc0e3f67be87cfe9e0d6cb4536c9639edb"
+  "source_hash": "7b29e5678d0fa91f37085f3c22dfecac22985d0db98c92d8af2c5244abd2fd22"
 }
