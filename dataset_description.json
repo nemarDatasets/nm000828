@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS and EEG of flow during Tetris at varied difficulty in healthy young adults (Watanabe et al. 2024)",
+  "Name": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
