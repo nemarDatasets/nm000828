@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 13 healthy young adults playing Tetris at varied difficulty levels (easy, optimal, hard) to induce differing intensities of flow state. Oxygenated, deoxygenated and total hemoglobin concentrations were recorded over the left prefrontal-parietal region with 22 channels. The data were converted to BIDS-NIRS (SNIRF) from a public figshare release, and the source release also includes EEG and visual analog scale data.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system using a 3 x 5 probe configuration over the left prefrontal-parietal region, at a sampling rate of about 10.17 Hz. Participants played Tetris at three difficulty levels while EEG (6 channels, 500 Hz) and flow ratings were also collected. Hemoglobin tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of oxygenated and deoxygenated haemoglobin concentration changes from 13 healthy young adults playing Tetris at varied difficulty levels (easy, optimal, hard). It was collected to study the flow state and its EEG and fNIRS biomarkers. Recordings cover a left prefrontal-parietal probe layout with 22 channels and were converted to BIDS-NIRS (SNIRF) from the public figshare release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system over the left prefrontal-parietal region in a 3 × 5 optode configuration at about 10.17 Hz. Participants played Tetris at three difficulty levels, and HbO, HbR and total Hb concentration changes were provided in per-subject tables. Simultaneous EEG and VAS data exist in the source release but were not converted.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Saki Watanabe": {},
     "Tatsuya Suzuki": {},
@@ -25,14 +25,10 @@
       "term": "Tetris"
     },
     {
-      "term": "Video Games",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018910"
+      "term": "video game"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "hemoglobin"
@@ -81,5 +77,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "eee0bf548f9ca0826af2f8942bd1645cc64d190cf0efcef9572730cb3af4fc64"
+  "source_hash": "71dc494350d760edd093bd43d2f6bcd0e3ade1e68df2b06ccd1537c7e6dd4b80"
 }
