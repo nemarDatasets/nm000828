@@ -1,7 +1,7 @@
 {
   "Name": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Saki Watanabe",
@@ -13,6 +13,10 @@
     "https://doi.org/10.14326/abe.13.335"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "2d263f964f",
@@ -30,5 +34,5 @@
   "EthicsApprovals": [
     "This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22–558)."
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
