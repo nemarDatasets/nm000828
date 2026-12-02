@@ -1,3 +1,12 @@
+1.0.16 2026-12-02
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Enrichment: removed 4 doc/image files.
+  - Enrichment: removed stale file reference sourcedata/paper/10.14326_abe.13.335.pdf from README.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Name is "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels", the title of the upstream record (since 2026-11-20); the earlier entries that give another Name describe names no longer in use. README title set to match.

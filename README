@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 ## Dataset type: derivative
 - dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
 - Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables.
+
+## Citation and contact
+
+Saki Watanabe, Tatsuya Suzuki, Yumie Ono. "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels". https://doi.org/10.51068/data.abe.28571420.v1. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:28571420)
@@ -16,6 +21,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
 - Associated paper: doi:10.14326/abe.13.335 (Predicting the Intensity of the Flow State Using EEG and fNIRS Biomarkers) [paper link (confirmed, repo)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22–558)..
+
+
+## At a glance
+
+- 13 participant(s); 13 SNIRF recording(s); task(s): tetris; device (sidecar): NIRx NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -75,14 +91,12 @@ Acquisition facts that the recording files do not state, with where each value c
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-- sourcedata/paper/10.14326_abe.13.335.pdf: open-access PDF of the paper (CC-BY).
 
 ## Paper and verification
 
 - Paper: Saki WATANABE (first author) (2024). Predicting the Intensity of the Flow State Using EEG and fNIRS Biomarkers. Advanced Biomedical Engineering. https://doi.org/10.14326/abe.13.335
 - Association with this dataset: confirmed (data statement: figshare record of the same Tetris flow experiment (EEG 6 channels, fNIRS 3 x 5 left prefrontal-parietal, 10.17 Hz) / deposit ReferencesAndLinks [...]; N: 13 healthy young adults / deposit 13 sub-* folders; participants.tsv age mean 22.46 (20-30); task: Tetris at easy / optimal / hard difficulty / deposit TaskName tetris; device: NIRSport2 (NIRx), 10.17 Hz, 3 x 5 probe over left prefrontal-parietal region / deposit table export, 10.1725 Hz, 22 channels; authors: Watanabe S, Suzuki T, Ono Y (Advanced Biomedical Engineering) / deposit Authors: Saki Watanabe; Tatsuya Suzuki; Yumie Ono).
 - Checked against this deposit at commit dd81f5f56217 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.14326_abe.13.335.pdf, sourcedata/paper/10.14326_abe.13.335.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (5): device.sampling_rate_hz (10.17); placement.n_channels (22); participants.n (13); participants.age_mean (22.5); participants.age_sd (2.5).
 - Filled in from the paper (3): Manufacturer = NIRx in *_nirs.json (13 files) (doi:10.14326/abe.13.335, page 2, paragraph 6); ManufacturersModelName = NIRSport2 in *_nirs.json (13 files) (doi:10.14326/abe.13.335, page 2, paragraph 6); EthicsApprovals = This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22 [...] in dataset_description.json (doi:10.14326/abe.13.335, page 7, paragraph 20).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.holder (3 x 5 probe configuration); placement.regions (left prefrontal-parietal region); participants.population (adults).
