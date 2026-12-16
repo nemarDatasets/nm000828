@@ -26,13 +26,14 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.51068/data.abe.28571420.v1"
+      "DOI": "10.51068/data.abe.28571420.v1",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.14326/abe.13.335).",
   "DatasetVersion": "1.0.16",
   "EthicsApprovals": [
-    "This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22–558)."
+    "This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22\u2013558)."
   ],
   "Version": "1.0.16"
 }

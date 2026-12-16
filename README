@@ -11,7 +11,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Citation and contact
 
-Saki Watanabe, Tatsuya Suzuki, Yumie Ono. "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels". https://doi.org/10.51068/data.abe.28571420.v1. This deposit is a signal-identical BIDS conversion of that release.
+Saki Watanabe, Tatsuya Suzuki, Yumie Ono. "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels". https://doi.org/10.51068/data.abe.28571420.v1. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -31,7 +31,7 @@ Saki Watanabe, Tatsuya Suzuki, Yumie Ono. "EEG and functional NIRS data during T
 
 ## At a glance
 
-- 13 participant(s); 13 SNIRF recording(s); task(s): tetris; device (sidecar): NIRx NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
+- 13 participant(s); 13 SNIRF recording(s); task(s): tetris; device (sidecar): NIRx NIRSport2; sampling 10.1725 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
