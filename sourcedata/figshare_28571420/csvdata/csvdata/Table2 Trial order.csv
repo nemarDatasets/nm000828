@@ -1,0 +1,14 @@
+﻿,trial1,trial2,trial3
+sub1,hard,optimal,easy
+sub2,hard,easy,optimal
+sub3,easy,hard,optimal
+sub4,optimal,hard,easy
+sub5,easy,hard,optimal
+sub6,easy,optimal,hard
+sub7,optimal,hard,easy
+sub8,optimal,easy,hard
+sub9,hard,easy,optimal
+sub10,hard,optimal,easy
+sub11,easy,optimal,hard
+sub12,easy,hard,optimal
+sub13,optimal,easy,hard

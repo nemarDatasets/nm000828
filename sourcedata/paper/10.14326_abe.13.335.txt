@@ -1,7 +1,7 @@
 # Plain text of the paper: Saki WATANABE (first author) (2024). Predicting the Intensity of the Flow State Using EEG and fNIRS Biomarkers. Advanced Biomedical Engineering. https://doi.org/10.14326/abe.13.335
 # Source of this copy: https://www.jstage.jst.go.jp/article/abe/13/0/13_335/_pdf (publishedVersion), retrieved 2026-11-08T15:29:01Z; source sha256 47cf1c1176a4af2153ae137b86da2b1ca780e83554473e1612baaaa4cf9011e8.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text from the open-access article (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 
