@@ -109,10 +109,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter ",
       "Version": "ca02b73ce3",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/nemarDatasets/nm000828/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS deposit"
     }
   ],
   "SourceDatasets": [
@@ -162,7 +162,7 @@ sub-13	M	22
 ```
 # EEG and functional NIRS data during Tetris gameplay across varied difficulty levels
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Source
 

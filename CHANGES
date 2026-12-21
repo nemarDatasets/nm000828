@@ -1,3 +1,6 @@
+1.0.18	2026-12-21
+  - Replaced remaining local path templates and internal pipeline identifiers across code/ and unpacked sourcedata scripts with neutral placeholders (<PATH_TO_DATA>).
+
 1.0.17	2026-12-20
   - Unpacked sourcedata/figshare_28571420/csvdata.zip in place under sourcedata/figshare_28571420/csvdata/ so all upstream CSV tables are directly screened, and removed offline sourcedata/subject_map.tsv crosswalk.
   - Added reviewed Historical repository artifact inventory in README documenting public CC-BY-4.0 redistribution rights and de-identification for the 4 historical PDF/QC-plot artifacts removed in v1.0.16, while preserving the pinned Figshare source citation (doi:10.51068/data.abe.28571420.v1, Version '1').

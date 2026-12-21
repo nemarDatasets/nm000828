@@ -18,7 +18,7 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "2d263f964f",
       "CodeURL": "https://github.com/nemarDatasets/nm000828/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -35,5 +35,5 @@
   "EthicsApprovals": [
     "This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22–558)."
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
