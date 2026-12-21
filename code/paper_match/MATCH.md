@@ -1,7 +1,7 @@
 # Paper/report match of this deposit
 
 - Paper: Saki WATANABE (first author) (2024). Predicting the Intensity of the Flow State Using EEG and fNIRS Biomarkers. Advanced Biomedical Engineering. https://doi.org/10.14326/abe.13.335
-- Association: confirmed (data statement: figshare record of the same Tetris flow experiment (EEG 6 channels, fNIRS 3 x 5 left prefrontal-parietal, 10.17 Hz) / deposit ReferencesAndLinks [...]; N: 13 healthy young adults / deposit 13 sub-* folders; participants.tsv age mean 22.46 (20-30); task: Tetris at easy / optimal / hard difficulty / deposit TaskName tetris; device: NIRSport2 (NIRx), 10.17 Hz, 3 x 5 probe over left prefrontal-parietal region / deposit table export, 10.1725 Hz, 22 channels; authors: Watanabe S, Suzuki T, Ono Y (Advanced Biomedical Engineering) / deposit Authors: Saki Watanabe; Tatsuya Suzuki; Yumie Ono).
+- Association: confirmed (data statement: figshare record of the same Tetris flow experiment (EEG 6 channels, fNIRS 3 x 5 left prefrontal-parietal, 10.17 Hz) / deposit ReferencesAndLinks ...; N: 13 healthy young adults / deposit 13 sub-* folders; participants.tsv age mean 22.46 (20-30); task: Tetris at easy / optimal / hard difficulty / deposit TaskName tetris; device: NIRSport2 (NIRx), 10.17 Hz, 3 x 5 probe over left prefrontal-parietal region / deposit table export, 10.1725 Hz, 22 channels; authors: Watanabe S, Suzuki T, Ono Y (Advanced Biomedical Engineering) / deposit Authors: Saki Watanabe; Tatsuya Suzuki; Yumie Ono).
 - Checked against commit dd81f5f56217 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).

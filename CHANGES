@@ -1,3 +1,6 @@
+1.0.19	2026-12-21
+  - Removed internal conversion provenance fields from sidecars, cleaned remaining infrastructure tokens in code/.
+
 1.0.18	2026-12-21
   - Replaced remaining local path templates and internal pipeline identifiers across code/ and unpacked sourcedata scripts with neutral placeholders (<PATH_TO_DATA>).
 
@@ -74,11 +77,11 @@
   - Name changed to "EEG and fNIRS during Tetris gameplay at varied difficulty levels (Watanabe et al. 2024)" (was "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels").
 
 1.0.2	2026-11-05
-  - Acquisition facts filled from written sources or documented tests, with provenance (README Data provenance table, FactsProvenance in *_nirs.json, code/facts.json; device-spec, software-convention and data-derived values flagged): wavelengths 760/850 (device-spec); device NIRx NIRSport2 (paper); sampling frequency 10.17 (paper); hb unit mM (derived-from-data); channel kinds per channel: oxy-Hb, deoxy-Hb, total-Hb  (stated). Second correction: the Hb unit is now decided by the documented unit tests of unit-verification checks (derived-from-data, medium confidence), replacing the earlier magnitude-only inference.
+  - Acquisition facts filled from written sources or documented tests, with provenance (README Data provenance table, code/facts.json; device-spec, software-convention and data-derived values flagged): wavelengths 760/850 (device-spec); device NIRx NIRSport2 (paper); sampling frequency 10.17 (paper); hb unit mM (derived-from-data); channel kinds per channel: oxy-Hb, deoxy-Hb, total-Hb  (stated). Second correction: the Hb unit is now decided by the documented unit tests of unit-verification checks (derived-from-data, medium confidence), replacing the earlier magnitude-only inference.
   - The files now load in MNE-Python; Known issues sentences no longer true were removed. Signal values unchanged.
 
 1.0.1	2026-11-05
-  - Acquisition facts that the first conversion lacked are now filled from written sources, with provenance (README 'Data provenance' table, FactsProvenance in *_nirs.json, code/facts.json; device-specification, software-convention and data-derived values are flagged): wavelengths 760/850 (device-spec); device NIRx NIRSport2 (paper); sampling frequency 10.17 (paper); hb unit mM (derived-from-data); channel kinds per channel: oxy-Hb, deoxy-Hb, total-Hb  (stated).
+  - Acquisition facts that the first conversion lacked are now filled from written sources, with provenance (README 'Data provenance' table, code/facts.json; device-specification, software-convention and data-derived values are flagged): wavelengths 760/850 (device-spec); device NIRx NIRSport2 (paper); sampling frequency 10.17 (paper); hb unit mM (derived-from-data); channel kinds per channel: oxy-Hb, deoxy-Hb, total-Hb  (stated).
   - The files now load in MNE-Python; Known issues sentences that are no longer true were removed. Signal values unchanged.
 
 1.0.0	2026-11-05
