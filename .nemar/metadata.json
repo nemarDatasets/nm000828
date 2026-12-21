@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
-  "description": "This dataset contains fNIRS recordings from 13 healthy young adults playing Tetris at varied difficulty levels (easy, optimal, hard), collected to study the flow state. It provides oxygenated, deoxygenated and total hemoglobin concentration changes from 22 optical channels over the left prefrontal-parietal region, converted to BIDS-NIRS (SNIRF). Simultaneously recorded EEG and VAS data exist in the source release but were not converted.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system using a 3 x 5 probe configuration over the left prefrontal-parietal region at about 10.17 Hz. Hemoglobin concentration tables from the source release were written unchanged to SNIRF, with event trigger codes converted to events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings, converted to BIDS-NIRS/SNIRF, from 13 healthy young adults playing Tetris at varied difficulty levels (easy, optimal, hard). It provides oxygenated, deoxygenated and total haemoglobin concentration changes across 22 optical channels over the left prefrontal-parietal region, recorded with a NIRx NIRSport2. The data were collected to study biomarkers of flow-state intensity using EEG and fNIRS.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 using a 3 x 5 probe configuration over the left prefrontal-parietal region at a sampling rate of 10.17 Hz (22 channels). Participants played Tetris at three difficulty levels. Released HbO, HbR and HbT values were converted unchanged to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,10 +25,17 @@
       "term": "Tetris"
     },
     {
+      "term": "Video Games",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018910"
+    },
+    {
       "term": "hemoglobin"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     }
   ],
   "related_identifiers": [
@@ -73,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bd0bdc3a5f66077b2cb6b466edf8177ef2de6813bd21b363529e2f43aebc9042"
+  "source_hash": "01ed284496488f72a0fb9926240b3ffecc274b0f866753a63c33f2ab4e3136dc"
 }
