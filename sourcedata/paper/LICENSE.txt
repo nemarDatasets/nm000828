@@ -1,9 +1,0 @@
-Paper: Predicting the Intensity of the Flow State Using EEG and fNIRS Biomarkers
-DOI: https://doi.org/10.14326/abe.13.335
-Journal / year: Advanced Biomedical Engineering 2024
-File: 10.14326_abe.13.335.txt (plain-text extract; article PDF omitted)
-Downloaded from: https://www.jstage.jst.go.jp/article/abe/13/0/13_335/_pdf (final URL https://www.jstage.jst.go.jp/article/abe/13/0/13_335/_pdf)
-Version: publishedVersion
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: OpenAlex work https://openalex.org/W4405014757 location https://doi.org/10.14326/abe.13.335 field "license" = 'cc-by'; retrieved 2026-11-05T11:17:47Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
