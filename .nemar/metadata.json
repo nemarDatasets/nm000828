@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
-  "description": "This dataset contains fNIRS recordings, with associated EEG in the source release, from 13 healthy young adults playing Tetris at three difficulty levels (easy, optimal, hard) to study the flow state. The BIDS-NIRS copy holds oxygenated, deoxygenated and total hemoglobin concentration changes from 22 optical channels over the left prefrontal-parietal region, recorded with a NIRx NIRSport2 at about 10.17 Hz. It supports research on predicting flow-state intensity from EEG and fNIRS biomarkers.",
-  "methods_description": "Hemoglobin concentration changes were recorded with a NIRx NIRSport2 system (3 × 5 probe configuration over the left prefrontal-parietal region) at 10.17 Hz while participants played Tetris at varied difficulty levels. The released signal tables were converted unchanged to SNIRF 1.1 and BIDS-NIRS, with trigger codes written as events.",
+  "description": "A derivative BIDS-NIRS conversion of processed fNIRS hemoglobin concentration changes (oxy-, deoxy- and total-Hb) from 13 healthy young adults playing Tetris at three difficulty levels (easy, optimal, hard). The data were collected to study the flow state and its prediction from EEG and fNIRS biomarkers. This copy contains only the fNIRS recordings from the original figshare release, with systemic noise removed by hemodynamic separation.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 using a 3 x 5 probe over the left prefrontal-parietal region at about 10.17 Hz. Each participant completed three Tetris trials of about 5 minutes at randomized difficulty levels. Each trial was followed by a 30 s rest and a questionnaire of about 90 s. Systemic noise was removed from the raw signals with a hemodynamic separation method before release.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,17 +25,13 @@
       "term": "Tetris"
     },
     {
-      "term": "hemoglobin"
+      "term": "game difficulty"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "Video Games",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018910"
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -66,7 +62,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.17 GB (82 files)"
+    "516 MB (43 files)"
   ],
   "formats": [
     ".html",
@@ -79,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b89e78155ee8311a11e46acd86318df13d5dea2e8547b420dff2c73fa8414c92"
+  "source_hash": "76a5c9ce11368bf1e005065d526dbbb556d048b890aa6aeee8fca80481065a05"
 }
