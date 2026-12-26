@@ -1,12 +1,16 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS participant label, sub-01 to sub-13"
   },
   "sex": {
-    "Description": "Sex as given in the source"
+    "Description": "Sex, from Table1 (Participant information) of the figshare release",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
   },
   "age": {
-    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
+    "Description": "Age at the time of the experiment, from Table1 (Participant information) of the figshare release",
     "Units": "year"
   }
 }

@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Re-run the BIDS conversion of figshare_28571420 from sourcedata/figshare_28571420/ (converter commit 2d263f964f).
+# Re-run the BIDS conversion of figshare_28571420 (converter commit 2d263f964f).
+# First download csvdata.zip from https://doi.org/10.51068/data.abe.28571420.v1 into sourcedata/figshare_28571420/ (not part of this copy).
 # usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
 # Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
 # (code/conversion/inputs/); reproduce.py points it at sourcedata/figshare_28571420/ instead of the campaign path

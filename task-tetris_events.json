@@ -8,23 +8,23 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "Trigger code of the source table (Table6). Meanings follow the figshare record; each recording holds three trials of four triggers. The difficulty level of a trial is not coded in the trigger.",
     "Levels": {
-      "1": "meaning not stated in the source",
-      "2": "meaning not stated in the source",
-      "3": "meaning not stated in the source",
-      "4": "meaning not stated in the source",
-      "5": "meaning not stated in the source",
-      "6": "meaning not stated in the source",
-      "7": "meaning not stated in the source",
-      "8": "meaning not stated in the source",
-      "9": "meaning not stated in the source",
-      "10": "meaning not stated in the source",
-      "11": "meaning not stated in the source",
-      "12": "meaning not stated in the source"
+      "1": "Start of the Tetris task, trial 1",
+      "2": "Start of the rest period after the task, trial 1",
+      "3": "Start of the questionnaire, trial 1",
+      "4": "End of the questionnaire, trial 1",
+      "5": "Start of the Tetris task, trial 2",
+      "6": "Start of the rest period after the task, trial 2",
+      "7": "Start of the questionnaire, trial 2",
+      "8": "End of the questionnaire, trial 2",
+      "9": "Start of the Tetris task, trial 3",
+      "10": "Start of the rest period after the task, trial 3",
+      "11": "Start of the questionnaire, trial 3",
+      "12": "End of the questionnaire, trial 3"
     }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Amplitude stored with the SNIRF stimulus marker (1 for every event); it is not the trigger code"
   }
 }

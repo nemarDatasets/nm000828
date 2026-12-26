@@ -15,7 +15,7 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables."
+      "Description": "The release holds oxy-Hb, deoxy-Hb and total-Hb concentration changes and no measured light intensities. The figshare record states: \"The systemic noise component of the raw fNIRS data was removed using the hemodynamic separation method.\" This copy converts the released values unchanged."
     },
     {
       "Name": "fnirs_bids converter",
@@ -35,5 +35,5 @@
   "EthicsApprovals": [
     "This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22–558)."
   ],
-  "Version": "1.0.19"
+  "Version": "1.0.20"
 }

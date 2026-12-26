@@ -1,3 +1,12 @@
+1.0.20	2026-12-26
+  - README rewritten: removed statements about sourcedata/, which is no longer in this copy, and corrected the statements that the source does not describe the processing or the trigger codes.
+  - task-tetris_events.json: the 12 trigger codes now carry the meanings given in the figshare record.
+  - dataset_description.json: GeneratedBy names the hemodynamic separation method stated by the figshare record.
+  - participants.json: column descriptions name the source table; sex levels defined.
+  - code/: run.sh and README say that the source archive must be downloaded first; references to other datasets removed.
+  - code/: contact addresses in scripts replaced with a neutral address.
+  - derivatives/neuralreport/ regenerated. No recording, channel or event table changed.
+
 1.0.19	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Removed internal conversion provenance fields from sidecars, cleaned remaining infrastructure tokens in code/.

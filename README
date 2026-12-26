@@ -1,123 +1,69 @@
 # EEG and functional NIRS data during Tetris gameplay across varied difficulty levels
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
-In short: fNIRS and EEG of flow during Tetris at varied difficulty in healthy young adults (Watanabe et al. 2024).
-
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.14326%2Fabe.13.335-blue)](https://doi.org/10.14326/abe.13.335)
-
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-## Dataset type: derivative
-- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables.
-
-## Citation and contact
-
-Saki Watanabe, Tatsuya Suzuki, Yumie Ono. "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels". https://doi.org/10.51068/data.abe.28571420.v1. This deposit is a BIDS conversion of that release.
+This derivative BIDS-NIRS dataset holds processed fNIRS hemoglobin concentration changes from 13 healthy young adults who played Tetris at three difficulty levels (easy, optimal, hard) in a study of the flow state. It is a conversion of a public figshare release by Saki Watanabe, Tatsuya Suzuki and Yumie Ono.
 
 ## Source
 
-- Repository: figshare (figshare:28571420)
-- Dataset DOI: https://doi.org/10.51068/data.abe.28571420.v1
-- Authors (from the source dataset description; the repository account list differs): Saki Watanabe; Tatsuya Suzuki; Yumie Ono
-- Publication year: 2025
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
-- Associated paper: doi:10.14326/abe.13.335 (Predicting the Intensity of the Flow State Using EEG and fNIRS Biomarkers) [paper link (confirmed, repo)]
+- Dataset record: figshare 28571420, version 1, https://doi.org/10.51068/data.abe.28571420.v1
+- Licence of the record: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The `LICENSE` file holds the licence text.
+- Paper: Watanabe S, Suzuki T, Ono Y (2024). Predicting the Intensity of the Flow State Using EEG and fNIRS Biomarkers. Advanced Biomedical Engineering 13:335. https://doi.org/10.14326/abe.13.335
 
+Please cite the dataset record and the paper.
 
-## Licence and ethics status (2026-12-01)
+## Ethics
 
-- Licence recorded for this deposit: CC-BY-4.0. Official Creative Commons Attribution 4.0 International legal text is provided in `LICENSE`.
-- Ethics approvals recorded in dataset_description.json: This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22–558)..
+The paper states: "This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22–558)."
 
+## What was converted
 
-## At a glance
+- Converted: the 13 fNIRS time-series tables of the release (Table6), one per participant. Participant sex and age come from Table1.
+- Not converted: trial order (Table2), flow scores (Table3), visual analog scale time series (Table4), EEG time series (Table5, 6 channels at 500 Hz) and MNI channel coordinates (Table7). They remain available from the figshare record. This copy therefore contains no EEG, although the title of the record names it.
+- The source files themselves are not part of this copy.
 
-- 13 participants (`sub-01` to `sub-13`); 13 SNIRF recordings (0 sessions); 66 channels per recording (22 optical channels x 3 hemoglobin series: 22 `NIRSCWHBO` oxy-Hb, 22 `NIRSCWHBR` deoxy-Hb, and 22 `MISC` total-Hb); sampling rate 10.17 Hz (10.1725 Hz); task: `tetris`; device: NIRx NIRSport2 (details in Conversion below).
+## Recordings
 
-## Contents of this copy
+- 13 participants (`sub-01` to `sub-13`), one recording each, no sessions, task `tetris`, 5.30 hours in total.
+- Device: NIRx NIRSport2, 3 x 5 probe over the left prefrontal-parietal region.
+- Sampling rate: 10.17 Hz in the paper and the record; the time column of the tables gives 10.1725 Hz, the value used in the sidecars. No resampling was done.
+- 66 channels per recording: 22 oxy-Hb (`NIRSCWHBO`), 22 deoxy-Hb (`NIRSCWHBR`) and 22 total-Hb (`MISC`).
 
-- Recordings converted: 13 of 13 selected (table files in the release); subjects: 13; total duration: 5.296 h.
-- fNIRS recording files found by the census, by format: {'table': 13}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 42}. They stay available from the source repository.
-- Tasks (BIDS task labels): tetris.
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 286, 'NIRSCWHBR': 286, 'MISC': 286}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+## Processing before release
 
-## Participants
+The signals are not raw light intensities. The figshare record states: "The systemic noise component of the raw fNIRS data was removed using the hemodynamic separation method."
 
-- participants.tsv lists the 13 converted subjects. Columns sex, age come from the source participants.tsv or the recording file headers (13 subjects).
-- sex and age from Table1 Participant information.csv of the release
+In all 13 recordings deoxy-Hb equals -0.6 times oxy-Hb, so the two series are not independent measurements. The paper used only oxy-Hb for its analysis for this reason.
 
-## Conversion
-
-- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Per-subject fNIRS csv (Table6): header 'time [s],trigger,ch<k>: oxy-Hb,ch<k>: deoxy-Hb,ch<k>: total-Hb' for 22 channels, time step 0.0983 s; trigger column holds event codes.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-to-BIDS participant mapping table is omitted from public BIDS distribution for privacy.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-
-## Data provenance
-
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Wavelengths (nm) | 760, 850 | https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11) | Illumination type LED / LED / LASER ... Source wavelengths (nm) 760/850 / 760/850 / 785/830 (columns: Single device / Multi-device mode / With Borealis) | device-spec |
-| Device | NIRx NIRSport2 | Adv Biomed Eng 13:335 doi:10.14326/abe.13.335 (J-STAGE PDF, Methods) | The optical probes of the fNIRS system (NIRSport2, NIRx Medical Technologies LLC, NY , USA) were placed over the left prefrontal-parietal region in a 3 × 5 configuration | paper |
-| Sampling frequency (Hz) | 10.17 | doi:10.14326/abe.13.335 | Oxygenated hemoglobin (oxy-Hb) and deoxygenated hemoglobin (deoxy-Hb) concentrations were measured at a sampling rate of 10.17 Hz. | paper |
-| Hemoglobin unit | mM | test on the released values | T2 HbO range5-95 0.003338 -> mM 3.3 uM (in range, 1.1x above upper), mM*cm 0.19 uM (1.6x below lower), mM*mm 0.019 uM, uM 0.003 uM, M 3300 uM; cardiac p-p 0.000828 (SNR 5.0) -> mM 0.83 uM (1.7x above), mM*cm 0.046 uM (1.1x below). T3 n/a (no optode positions). T4 HbO/HbR std ratio 1.667, corr -1.00000 (HbR = -0.6 x HbO exactly: the release derives both from one signal; sanity only). T5 no unit ... | derived-from-data |
-| Channel kinds | per channel: oxy-Hb, deoxy-Hb, total-Hb (total = oxy+deoxy within 1e-7) | csvdata.zip!csvdata/Table6 .../Table6_1 ... (sub1).csv header | time [s],trigger,ch1: oxy-Hb,ch1: deoxy-Hb,ch1: total-Hb,ch2: oxy-Hb,... | stated |
-
-- Flag: Wavelengths (nm), Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Wavelengths (nm): Paper names NIRSport2 only. The laser 785/830 option exists only "With Borealis" (MRI fibre system). This study is a lab EEG+fNIRS Tetris experiment (no MRI), so the LED single-device 760/850 applies.
-- Sampling frequency (Hz): time column step 0.098304 s = 10.1725 Hz (derived, sub1/sub7)
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
+The conversion to SNIRF and BIDS did not filter, resample, crop or rescale the values.
 
 ## Events
 
-- 156 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- trial_type is the raw trigger code (1-12, once each per run); the release does not define the codes. The order of the three difficulty levels (easy/optimal/hard) per subject is in Table2 Trial order.csv and flow scores in Table3 Flow score.csv of the source; neither is mapped to events.
+Each recording has 12 events, triggers 1 to 12 once each, in three trials. The figshare record gives their meaning:
 
-## Known gaps
+| trial_type | Meaning |
+|---|---|
+| 1, 5, 9 | Start of the Tetris task (trials 1, 2, 3) |
+| 2, 6, 10 | Start of the rest period after the task |
+| 3, 7, 11 | Start of the questionnaire |
+| 4, 8, 12 | End of the questionnaire |
 
-- in the header (EEG columns state uV, Hb columns state none); no README in the release.
-- no source/detector pairs in the table (channel k = ch<k>); per-subject MNI channel coordinates (Table MNI coordinate csv) not converted.
-- EEG (Table5, 6 channels, 500 Hz) and VAS (Table4) time series of the same sessions are other modalities and not converted; trial order/flow score tables not mapped to events.
+The task lasts about 5 minutes, the rest about 30 seconds and the questionnaire about 90 seconds. Durations are n/a because the source marks onsets only. The difficulty of each trial was randomized and is listed in Table2 of the record; it is not coded in `events.tsv`.
 
-## Source data, code and quality checks (version 1.0.3)
+## Values not stated by the source
 
-- sourcedata/figshare_28571420/: the upstream Figshare release (`doi:10.51068/data.abe.28571420.v1`, CC-BY-4.0) unpacked in place under `sourcedata/figshare_28571420/csvdata/` (61 total files in `sourcedata/`, all plain-text CSV/TSV/TXT tables; see `sourcedata/README`).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- Hemoglobin unit: the tables give no unit. `mM` was inferred from the size of the values.
+- Wavelengths: 760 and 850 nm come from the NIRSport2 specification, not from the record or the paper.
+- Optodes: the tables number channels and name no source-detector pairs. The indices `S1_D1` to `S22_D22` are channel numbers, not optode identities, and positions are n/a.
 
-## Paper and verification
+## Files that exist only in earlier commits
 
-- Paper: Saki WATANABE (first author) (2024). Predicting the Intensity of the Flow State Using EEG and fNIRS Biomarkers. Advanced Biomedical Engineering. https://doi.org/10.14326/abe.13.335
-- Association with this dataset: confirmed (data statement: figshare record of the same Tetris flow experiment (EEG 6 channels, fNIRS 3 x 5 left prefrontal-parietal, 10.17 Hz) / deposit ReferencesAndLinks ...; N: 13 healthy young adults / deposit 13 sub-* folders; participants.tsv age mean 22.46 (20-30); task: Tetris at easy / optimal / hard difficulty / deposit TaskName tetris; device: NIRSport2 (NIRx), 10.17 Hz, 3 x 5 probe over left prefrontal-parietal region / deposit table export, 10.1725 Hz, 22 channels; authors: Watanabe S, Suzuki T, Ono Y (Advanced Biomedical Engineering) / deposit Authors: Saki Watanabe; Tatsuya Suzuki; Yumie Ono).
-- Checked against this deposit at commit dd81f5f56217 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (5): device.sampling_rate_hz (10.17); placement.n_channels (22); participants.n (13); participants.age_mean (22.5); participants.age_sd (2.5).
-- Filled in from the paper (3): Manufacturer = NIRx in *_nirs.json (13 files) (doi:10.14326/abe.13.335, page 2, paragraph 6); ManufacturersModelName = NIRSport2 in *_nirs.json (13 files) (doi:10.14326/abe.13.335, page 2, paragraph 6); EthicsApprovals = This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22 ... in dataset_description.json (doi:10.14326/abe.13.335, page 7, paragraph 20).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.holder (3 x 5 probe configuration); placement.regions (left prefrontal-parietal region); participants.population (adults).
-- Disagrees (0): nothing.
-- Ethics (paper): "This study was approved by the Ethical Review Committee of Science and Technology, Meiji University (approval number: 22–558)." (doi:10.14326/abe.13.335, page 7, paragraph 20); consent: "after in formed consent was obtained from each participant".
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 13 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+Some files were removed from the current tree but remain in earlier commits:
 
-## Historical repository artifact inventory
+- The article PDF, distributed by J-STAGE under CC BY.
+- Three quality-control plots (channel counts, signal-quality histograms, channel standard deviation). They show axes and aggregate values, with no names, dates or photographs.
+- The figshare release archive `csvdata.zip` and its unpacked tables (CC BY 4.0).
+- A 13-row table pairing each participant number of the release with the same number as BIDS label. It holds no names, initials or dates.
 
-- Prior commits (`v1.0.0` to `v1.0.15`, cleaned in `v1.0.16`) contained 4 non-recording document/image files that are absent from the current tree:
-  1. `10.14326_abe.13.335.pdf` (formerly under `sourcedata/`): the published open-access journal article by Watanabe, Suzuki, and Ono (2024, *Advanced Biomedical Engineering* 13:335, `https://doi.org/10.14326/abe.13.335`), distributed by J-STAGE under **CC-BY-4.0** (public redistribution explicitly permitted; contains only published aggregate study text/figures and zero participant-identifying records; retained in current `HEAD` as plain-text extract `sourcedata/paper/10.14326_abe.13.335.txt` with license provenance in `sourcedata/paper/LICENSE.txt`).
-  2. Three converter-generated quality-control diagnostic PNG plots (formerly under `code/`): automated summary plots rendered strictly from the de-identified BIDS derivative signals (`sub-01` to `sub-13`), containing zero participant names, dates, faces, or clinical identifiers, and authored under this deposit's **CC-BY-4.0** license.
+## Other folders
 
-## Directory layout
-
-- `.bidsignore`, `CHANGES`, `LICENSE`, `README`, `dataset_description.json`, `participants.json`, `participants.tsv`, `task-tetris_events.json`: dataset-level BIDS metadata, official license text, participant table, and root event definitions.
-- `sub-01/nirs/` .. `sub-13/nirs/` (13 participants, 13 SNIRF recordings): `*_task-tetris_nirs.snirf`, `*_task-tetris_nirs.json`, `*_task-tetris_channels.tsv` (66 channels/run at 10.17 Hz / 10.1725 Hz), `*_task-tetris_events.tsv`, `*_optodes.tsv`, `*_coordsystem.json`.
-- `derivatives/neuralreport/`: derived BIDS outputs (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
-- `code/`: BIDS conversion, processing, quality-control, and verification scripts/reports (`code/README`, `code/conversion/`, `code/facts.json`, `code/paper_match/`, `code/pipeline/`, `code/processing/`, `code/qc/`, `code/review/`, `code/summary.json`, `code/track2/`).
-- `sourcedata/`: unpacked Figshare CSV tables under `sourcedata/figshare_28571420/csvdata/` (`Table1`..`Table6` CSV files), `MANIFEST.tsv`, `EXCLUDED.tsv`, `sourcedata/paper/10.14326_abe.13.335.txt`, `sourcedata/paper/LICENSE.txt`, `sourcedata/LICENCE-source.txt`, and `sourcedata/README` (61 files total).
+- `code/`: conversion, quality-control and review scripts and reports. The review reports describe the first conversion.
+- `derivatives/neuralreport/`: quality-control report.
