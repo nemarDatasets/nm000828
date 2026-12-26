@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
-  "description": "A derivative BIDS-NIRS conversion of processed fNIRS hemoglobin concentration changes (oxy-, deoxy- and total-Hb) from 13 healthy young adults playing Tetris at three difficulty levels (easy, optimal, hard). The data were collected to study the flow state and its prediction from EEG and fNIRS biomarkers. This copy contains only the fNIRS recordings from the original figshare release, with systemic noise removed by hemodynamic separation.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 using a 3 x 5 probe over the left prefrontal-parietal region at about 10.17 Hz. Each participant completed three Tetris trials of about 5 minutes at randomized difficulty levels. Each trial was followed by a 30 s rest and a questionnaire of about 90 s. Systemic noise was removed from the raw signals with a hemodynamic separation method before release.",
+  "description": "This derivative BIDS-NIRS dataset contains processed fNIRS hemoglobin concentration changes (oxy-, deoxy- and total-Hb) from 13 healthy young adults playing Tetris at three difficulty levels (easy, optimal, hard). It was created to study the flow state. The data are a BIDS conversion of a public figshare release, and the EEG and several other tables from the original release were not converted.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 using a 3 x 5 probe over the left prefrontal-parietal region at about 10.17 Hz. Each participant completed three Tetris trials of about 5 minutes, each followed by about 30 s of rest and a questionnaire of about 90 s. The systemic noise component was removed by the depositors with a hemodynamic separation method before release. The values were converted to SNIRF/BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,16 +16,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
-    },
-    {
       "term": "flow state"
     },
     {
       "term": "Tetris"
     },
     {
-      "term": "game difficulty"
+      "term": "video game"
     },
     {
       "term": "hemoglobin concentration"
@@ -75,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "76a5c9ce11368bf1e005065d526dbbb556d048b890aa6aeee8fca80481065a05"
+  "source_hash": "ae118ab3b9385f54faeb8df86c88c32c8f7bb197d5d41caab87bc721d47303cc"
 }
