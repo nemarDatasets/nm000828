@@ -25,7 +25,7 @@ The paper states: "This study was approved by the Ethical Review Committee of Sc
 - 13 participants (`sub-01` to `sub-13`), one recording each, no sessions, task `tetris`, 5.30 hours in total.
 - Device: NIRx NIRSport2, 3 x 5 probe over the left prefrontal-parietal region.
 - Sampling rate: 10.17 Hz in the paper and the record; the time column of the tables gives 10.1725 Hz, the value used in the sidecars. No resampling was done.
-- 66 channels per recording: 22 oxy-Hb (`NIRSCWHBO`), 22 deoxy-Hb (`NIRSCWHBR`) and 22 total-Hb (`MISC`).
+- 66 channels per recording: 22 oxy-Hb (`NIRSCWHBO`), 22 deoxy-Hb (`NIRSCWHBR`) and 22 total-Hb (`MISC`). In each SNIRF file the first data block (`data1`) holds the 44 oxy-Hb and deoxy-Hb channels and the second (`data2`) the 22 total-Hb channels, so a reader that opens only the first block shows 44.
 
 ## Processing before release
 
