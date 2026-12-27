@@ -1,3 +1,5 @@
+1.0.22	2026-12-27
+	- Clarified dataset title to "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels (fNIRS subset)" (dataset contains only fNIRS recordings).
 1.0.21	2026-12-26
   - CHANGES: long entries of earlier versions shortened and paths of removed files taken out; all versions and dates kept.
   - README: states which SNIRF data block holds which channels. No recording, channel or event file changed.

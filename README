@@ -1,4 +1,4 @@
-# EEG and functional NIRS data during Tetris gameplay across varied difficulty levels
+# EEG and functional NIRS data during Tetris gameplay across varied difficulty levels (fNIRS subset)
 
 This derivative BIDS-NIRS dataset holds processed fNIRS hemoglobin concentration changes from 13 healthy young adults who played Tetris at three difficulty levels (easy, optimal, hard) in a study of the flow state. It is a conversion of a public figshare release by Saki Watanabe, Tatsuya Suzuki and Yumie Ono.
 

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels",
+  "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels (fNIRS subset)",
   "description": "This derivative BIDS-NIRS dataset contains processed fNIRS hemoglobin concentration changes (oxy-, deoxy- and total-Hb) from 13 healthy young adults playing Tetris at three difficulty levels (easy, optimal, hard). It was created to study the flow state. The data are a BIDS conversion of a public figshare release, and the EEG and several other tables from the original release were not converted.",
   "methods_description": "fNIRS was recorded with a NIRx NIRSport2 using a 3 x 5 probe over the left prefrontal-parietal region at about 10.17 Hz. Each participant completed three Tetris trials of about 5 minutes, each followed by about 30 s of rest and a questionnaire of about 90 s. The systemic noise component was removed by the depositors with a hemodynamic separation method before release. The values were converted to SNIRF/BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
