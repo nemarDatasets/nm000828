@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `EEG and functional NIRS data during Tetris gameplay across varied difficulty levels`.
+Automated signal quality and feasibility summary for `EEG and functional NIRS data during Tetris gameplay across varied difficulty levels (fNIRS subset)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS
