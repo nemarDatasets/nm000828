@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG and functional NIRS data during Tetris gameplay across varied difficulty levels (fNIRS subset)",
-  "description": "A derivative BIDS-NIRS conversion of processed fNIRS hemoglobin concentration changes from 13 healthy young adults playing Tetris at three difficulty levels (easy, optimal, hard). The data were collected in a study of the flow state with a NIRx NIRSport2 over the left prefrontal-parietal region. They include oxy-, deoxy- and total-Hb signals from which systemic noise was removed by hemodynamic separation.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 using a 3 x 5 probe over the left prefrontal-parietal region at about 10.17 Hz. Each participant completed three Tetris trials of about 5 minutes at randomized difficulty, each followed by a rest period of about 30 seconds and a questionnaire of about 90 seconds. Systemic noise was removed by the depositor with a hemodynamic separation method, and the values were converted to SNIRF/BIDS without further processing.",
+  "description": "A derivative BIDS-NIRS dataset of processed fNIRS hemoglobin concentration changes (oxy-, deoxy- and total-Hb) from 13 healthy young adults playing Tetris at three difficulty levels (easy, optimal, hard). It was recorded in a study of the flow state and converted from a public figshare release. The EEG, trial order, flow scores and visual analog scale data from the original release are not included in this copy.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 using a 3 x 5 probe over the left prefrontal-parietal region at about 10.17 Hz. Each participant played three Tetris trials of about 5 minutes, each followed by a rest period and a questionnaire. Systemic noise was removed from the raw signals by the depositors using a hemodynamic separation method. The BIDS conversion did not filter, resample or rescale the values.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "task difficulty"
+      "term": "prefrontal cortex"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -61,7 +61,7 @@
     "nirs"
   ],
   "sizes": [
-    "516 MB (43 files)"
+    "104 MB (14 files)"
   ],
   "formats": [
     ".html",
@@ -74,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "551da2a809fd273e9719b73bab194a7615dbdcd9eb1ecfd59115c214fc42bdc8"
+  "source_hash": "b302a79be8f58d54b3893c548b134cd40b437836e2e9996fc801a14c292cdde2"
 }
